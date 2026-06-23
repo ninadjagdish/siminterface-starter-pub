@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sim Interface">
+  <defs>
+    <radialGradient id="depth" cx="32%" cy="24%" r="72%">
+      <stop offset="0%" stop-color="#2aa782"/>
+      <stop offset="42%" stop-color="#12715b"/>
+      <stop offset="100%" stop-color="#083f34"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="16" y1="10" x2="44" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#052e27" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <circle cx="32" cy="32" r="28" fill="url(#depth)" filter="url(#shadow)"/>
+  <circle cx="25" cy="20" r="18" fill="url(#shine)"/>
+</svg>

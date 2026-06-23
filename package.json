@@ -1,0 +1,19 @@
+{
+  "name": "sim-interface-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first web app starter for running and chatting with System Dynamics models.",
+  "scripts": {
+    "install:frontend": "npm install --prefix frontend",
+    "install:backend": "node scripts/run-python.mjs -m pip install -r backend/requirements.txt",
+    "dev:backend": "node scripts/run-python.mjs -m uvicorn backend.app.main:app --reload",
+    "dev:frontend": "npm run dev --prefix frontend -- --host 127.0.0.1",
+    "dev": "node scripts/ensure-local-dev.mjs && concurrently -n backend,frontend -c blue,green \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "test:backend": "node scripts/run-python.mjs -m pytest backend/tests",
+    "test:frontend": "npm run test --prefix frontend",
+    "test": "npm run test:backend && npm run test:frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

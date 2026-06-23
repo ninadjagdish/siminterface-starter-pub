@@ -1,0 +1,54 @@
+# Local planning artifacts
+private-docs/
+ref docs/
+sim-interface-starter-project-plan.md
+sim-interface-starter-implementation-plan.md
+sim-interface-starter-working-implementation-plan.md
+sim-interface-starter-ai-assistant-plan.md
+sim-interface-starter-ai-assistant-working-implementation-plan.md
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.matplotlib-cache/
+.coverage
+coverage/
+htmlcov/
+
+# Node dependencies and builds
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+frontend/vite.config.d.ts
+frontend/vite.config.js
+
+# Local generated project data
+projects/*
+!projects/README.md
+
+# Local databases and binary data stores
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# macOS metadata
+.DS_Store
+
+# Editor metadata
+.idea/
+.vscode/
